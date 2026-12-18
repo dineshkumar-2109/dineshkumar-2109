@@ -25,7 +25,7 @@ I'm a Software Developer focused on building full-stack applications, backend se
 - 💼 **Current role:** Program Analyst Trainee at Cognizant, working on IoT systems.
 - 🧠 **Problem solving:** 800+ DSA problems solved across LeetCode and GeeksforGeeks.
 - 🤖 **AI focus:** LLMs, Generative AI, Retrieval-Augmented Generation (RAG), and LangChain.
-- ⚡ **Featured project:** InterviewAI — personalized interview preparation with AI-driven feedback.
+- ⚡ **Featured projects:** DocUChat, Saviour Gateway Service, and Energy Monitoring.
 - 🎓 **Education:** B.Tech in Electronics and Communication Engineering.
 
 ## 🛠️ Tech Stack
@@ -75,29 +75,35 @@ Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating
 
 ## 🚀 Featured Projects
 
-### ⭐ InterviewAI — AI-Powered Interview Preparation
+### 💬 [DocUChat](https://github.com/dineshkumar-2109/DocUChat)
 
-An AI-powered interview preparation platform that transforms resumes into personalized interview practice, evaluates answers, and helps candidates identify skill gaps.
+A document chat application for interacting with uploaded content through an AI-powered conversational interface.
 
-- Generates technical, behavioral, and coding questions from resumes.
-- Supports text and voice mock interviews, dynamic follow-ups, and AI-based feedback.
-- Includes ATS resume analysis, readiness scoring, learning roadmaps, and interview analytics.
-- Provides authentication and a responsive SaaS-style interface.
+**Tech:** JavaScript
 
-**Focus:** LLMs · Generative AI · Full-Stack Development · Voice AI
+### 🌐 [Saviour — Gateway Service](https://github.com/dineshkumar-2109/Saviour---Gateway-Service)
 
-### ⚡ PowerPulse — Energy Management System
+A gateway service repository built to support service routing and backend application communication.
 
-A full-stack energy monitoring application for tracking meter-level and line-level electricity consumption with interactive analytics and automated alerts.
+**Tech:** Java
 
-- Visualizes daily, weekly, and monthly consumption using React and Recharts.
-- Provides authenticated, role-based access through ASP.NET Core REST APIs and JWT.
-- Uses Entity Framework Core, SQL Server, and a repository/service architecture.
-- Detects abnormal energy usage with scheduled background services and configurable thresholds.
+### ⚡ [Energy Monitoring](https://github.com/dineshkumar-2109/Energy-Monitoring)
 
-**Tech:** React · ASP.NET Core Web API · SQL Server · Entity Framework Core · Recharts
+An intelligent energy monitoring and building automation project that collects meter and sensor data, applies automation logic, and presents real-time energy insights through interactive dashboards.
 
-> Repository and live-demo links are omitted because project-specific URLs were not included in the supplied resume. Visit my [portfolio](https://dineshportfolio-ashy.vercel.app/) for my work.
+**Tech:** JavaScript · IoT · Data Analytics · Automation
+
+### 🧰 [Fullstack Forge](https://github.com/dineshkumar-2109/fullstack-forge)
+
+A production-ready engineering skill for building full-stack applications and AI-powered products.
+
+**Tech:** Python · Full-Stack Development · AI Applications
+
+### 🧑‍💻 [Portfolio](https://github.com/dineshkumar-2109/portfolio)
+
+My personal portfolio website, available at [dineshportfolio-ashy.vercel.app](https://dineshportfolio-ashy.vercel.app/).
+
+**Tech:** TypeScript
 
 ## 💼 Experience
 
