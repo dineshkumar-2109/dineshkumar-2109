@@ -1,10 +1,9 @@
-
 <div align="center">
 
-# Dinesh Kumar Komalagunta Nageswararao
+# Dinesh Kumar Komalagunta Nageswara Rao
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=BD93F9&center=true&vCenter=true&width=700&lines=Software+Development+Engineer;Full-Stack+Developer;Building+REST+APIs+and+AI-Powered+Applications;IoT%2C+GenAI+%26+Backend+Engineering" alt="Software developer, full-stack engineer, and AI application builder" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=BD93F9&center=true&vCenter=true&width=700&lines=Software+Developer;Backend+and+REST+API+Engineer;Full-Stack+Developer;Building+Kafka+and+AI-Powered+Applications" alt="Software developer and backend engineer" />
 </a>
 
 <p>
@@ -18,17 +17,17 @@
 
 </div>
 
-## 👨‍💻 About Me
+## About Me
 
-I'm a Software Developer focused on building full-stack applications, backend services, and AI-powered products. My experience spans ASP.NET Core REST APIs, React applications, IoT device communication, and LLM-based interview preparation systems. I enjoy solving algorithmic problems and turning technical ideas into practical software.
+Software Developer with 1+ year of experience building backend services, REST APIs, and full-stack applications with ASP.NET Core, Java, Node.js, and React. Strong foundation in data structures and algorithms, object-oriented programming, and system design.
 
-- 💼 **Current role:** Program Analyst Trainee at Cognizant, working on IoT systems.
-- 🧠 **Problem solving:** 800+ DSA problems solved across LeetCode and GeeksforGeeks.
-- 🤖 **AI focus:** LLMs, Generative AI, Retrieval-Augmented Generation (RAG), and LangChain.
-- ⚡ **Featured projects:** DocUChat, Saviour Gateway Service, and Energy Monitoring.
-- 🎓 **Education:** B.Tech in Electronics and Communication Engineering.
+- Building telemetry and monitoring platforms with ASP.NET Core and C#.
+- Designing Kafka-driven, multi-tenant API gateway and control-plane systems.
+- Creating RAG applications with LangGraph and Pinecone.
+- Solved 600+ DSA problems across LeetCode and GeeksforGeeks.
+- Based in Nellore, India.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Languages**
 
@@ -37,140 +36,105 @@ I'm a Software Developer focused on building full-stack applications, backend se
 ![JavaScript](https://img.shields.io/badge/JavaScript-F1FA8C?style=for-the-badge&logo=javascript&logoColor=282A36)
 ![C%23](https://img.shields.io/badge/C%23-BD93F9?style=for-the-badge&logo=csharp&logoColor=282A36)
 
-**Frameworks & Libraries**
+**Backend & Web**
 
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-BD93F9?style=for-the-badge&logo=dotnet&logoColor=282A36)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-50FA7B?style=for-the-badge&logo=springboot&logoColor=282A36)
 ![Node.js](https://img.shields.io/badge/Node.js-50FA7B?style=for-the-badge&logo=nodedotjs&logoColor=282A36)
-![Express.js](https://img.shields.io/badge/Express.js-FFFFFF?style=for-the-badge&logo=express&logoColor=282A36)
 ![React](https://img.shields.io/badge/React-8BE9FD?style=for-the-badge&logo=react&logoColor=282A36)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-8BE9FD?style=for-the-badge&logo=tailwindcss&logoColor=282A36)
-![Entity Framework Core](https://img.shields.io/badge/Entity_Framework_Core-BD93F9?style=for-the-badge&logo=dotnet&logoColor=282A36)
+![REST APIs](https://img.shields.io/badge/REST_APIs-FF79C6?style=for-the-badge)
+![Microservices](https://img.shields.io/badge/Microservices-F1FA8C?style=for-the-badge)
 
-**Data & AI/ML**
+**Data, Messaging & AI**
 
-![LLMs](https://img.shields.io/badge/LLMs-FF79C6?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-BD93F9?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-50FA7B?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-50FA7B?style=for-the-badge&logo=chainlink&logoColor=282A36)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-8BE9FD?style=for-the-badge)
-
-**Databases**
-
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-FFFFFF?style=for-the-badge&logo=apachekafka&logoColor=282A36)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-FF5555?style=for-the-badge&logo=microsoftsqlserver&logoColor=FFFFFF)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8BE9FD?style=for-the-badge&logo=postgresql&logoColor=282A36)
-![MongoDB](https://img.shields.io/badge/MongoDB-50FA7B?style=for-the-badge&logo=mongodb&logoColor=282A36)
-![SQL](https://img.shields.io/badge/SQL-FFB86C?style=for-the-badge)
+![Pinecone](https://img.shields.io/badge/Pinecone-50FA7B?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-50FA7B?style=for-the-badge&logo=chainlink&logoColor=282A36)
+![LangGraph](https://img.shields.io/badge/LangGraph-BD93F9?style=for-the-badge)
 
-**Cloud, DevOps & Tools**
+**Cloud & Tools**
 
+![Azure](https://img.shields.io/badge/Azure-8BE9FD?style=for-the-badge&logo=microsoftazure&logoColor=282A36)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-8BE9FD?style=for-the-badge&logo=googlecloud&logoColor=282A36)
 ![Docker](https://img.shields.io/badge/Docker-8BE9FD?style=for-the-badge&logo=docker&logoColor=282A36)
 ![Git](https://img.shields.io/badge/Git-FF5555?style=for-the-badge&logo=git&logoColor=FFFFFF)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-FFFFFF?style=for-the-badge&logo=apachekafka&logoColor=282A36)
-![Unit Testing](https://img.shields.io/badge/Unit_Testing-BD93F9?style=for-the-badge)
+![Maven](https://img.shields.io/badge/Maven-FFB86C?style=for-the-badge&logo=apachemaven&logoColor=282A36)
 
-**Computer Science Fundamentals**
+**Computer Science**
 
-Data Structures & Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks · System Design
+Data Structures & Algorithms · Object-Oriented Programming · Operating Systems · Computer Networks · System Design
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 💬 [DocUChat](https://github.com/dineshkumar-2109/DocUChat)
+### Saviour — Multi-Tenant API Gateway & Control Plane
 
-A document chat application for interacting with uploaded content through an AI-powered conversational interface.
+A Kafka-driven gateway platform separating control-plane governance, edge request enforcement, and telemetry ingestion across three Maven modules.
 
-**Tech:** JavaScript
+- Multi-tenant organizations, users, versioned route configurations, SQL migrations, and audit logging.
+- Edge policy enforcement for rate limiting, idempotency, route registry updates, and Kafka configuration synchronization.
+- Asynchronous telemetry ingestion for tenant and platform observability endpoints.
+- Correlation IDs, Spring AOP logging, centralized exception handling, Spring Security, and service-layer tests.
 
-### 🌐 [Saviour — Gateway Service](https://github.com/dineshkumar-2109/Saviour---Gateway-Service)
+**Tech:** Java · Spring Boot · Maven · Apache Kafka · SQL
 
-A gateway service repository built to support service routing and backend application communication.
+### PowerPulse — Energy Management System
 
-**Tech:** Java
+A full-stack energy monitoring platform for meter-level and line-level consumption analytics.
 
-### ⚡ [Energy Monitoring](https://github.com/dineshkumar-2109/Energy-Monitoring)
+- JWT authentication and role-based access control for Admin, Manager, and Employee roles.
+- Scheduled threshold analysis, abnormal usage detection, and automated alerts.
+- EF Core query optimization, SQL Server indexing, pagination, aggregation, and batched checks improved performance by 30%.
+- Interactive Recharts dashboards for live and historical consumption.
 
-An intelligent energy monitoring and building automation project that collects meter and sensor data, applies automation logic, and presents real-time energy insights through interactive dashboards.
+**Tech:** React · ASP.NET Core Web API · SQL Server · Entity Framework Core · Recharts
 
-**Tech:** JavaScript · IoT · Data Analytics · Automation
-
-### 🧰 [Fullstack Forge](https://github.com/dineshkumar-2109/fullstack-forge)
-
-A production-ready engineering skill for building full-stack applications and AI-powered products.
-
-**Tech:** Python · Full-Stack Development · AI Applications
-
-### 🧑‍💻 [Portfolio](https://github.com/dineshkumar-2109/portfolio)
-
-My personal portfolio website, available at [dineshportfolio-ashy.vercel.app](https://dineshportfolio-ashy.vercel.app/).
-
-**Tech:** TypeScript
-
-## 💼 Experience
+## Experience
 
 <details>
-<summary><strong>Cognizant — Program Analyst Trainee | IoT SUS CoE</strong></summary>
+<summary><strong>Cognizant — Program Analyst | November 2025 – Present</strong></summary>
 
-**November 2025 – Present** · Client: Amazon
-
-- Migrated client sites from the Niagara Fox protocol to MQTT-based publish/subscribe communication for device and point data.
-- Validated data flow between JACE controllers and the Supervisor to confirm accurate device reporting after migration.
-- Investigated device connectivity issues and data discrepancies to restore reliable site monitoring.
-- Developed ASP.NET Core backend services and REST APIs for IoT telemetry collection and database-backed monitoring.
+- Developed ASP.NET Core backend services and REST APIs for a C# monitoring platform that collects telemetry data.
+- Implemented scheduled worker jobs to analyze sensor data, generate trends, and create automated alerts.
+- Stored telemetry data in databases to support monitoring and reporting.
+- Optimized an ASP.NET Core application running on worker nodes to improve processing efficiency.
 
 </details>
 
-## 🎓 Education & Certifications
+## Education & Certifications
 
-- **B.Tech, Electronics and Communication Engineering** — SRK Institute of Technology, April 2025 | CGPA: 7.2/10
-- **Claude Certified Developer — Foundations** — Foundational training in building applications with Claude and the Anthropic API.
-- **DSA Achievement** — Solved 800+ problems across LeetCode and GeeksforGeeks.
+- **B.Tech, Electronics and Communication Engineering** — SRK Institute of Technology | CGPA: 7.2/10 | April 2025
+- **Claude Certified Developer — Foundations** — Anthropic
+- **Microsoft Certified: SQL AI Developer Associate**
+- **Microsoft Certified: Azure AI Cloud Developer Associate**
+- **600+ DSA problems** solved across LeetCode and GeeksforGeeks
 
-## 🌱 Current Focus
-
-- Building production-style full-stack applications with React and backend REST APIs.
-- Exploring LLM-powered applications, RAG, and AI-driven user experiences.
-- Strengthening DSA, object-oriented design, and system design fundamentals.
-
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dineshkumar-2109&show_icons=true&hide_border=true&theme=dracula" />
-  <img src="https://github-readme-stats.vercel.app/api?username=dineshkumar-2109&show_icons=true&hide_border=true&theme=dracula" height="165" alt="GitHub statistics showing contributions, stars, and repositories" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dineshkumar-2109&show_icons=true&hide_border=true&theme=dracula" height="165" alt="GitHub statistics" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dineshkumar-2109&layout=compact&hide_border=true&theme=dracula" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dineshkumar-2109&layout=compact&hide_border=true&theme=dracula" height="165" alt="Most-used programming languages across public repositories" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dineshkumar-2109&layout=compact&hide_border=true&theme=dracula" height="165" alt="Top programming languages" />
 </picture>
 
-<img src="https://streak-stats.demolab.com?user=dineshkumar-2109&theme=dracula&hide_border=true" alt="GitHub contribution streak statistics" />
+<img src="https://streak-stats.demolab.com?user=dineshkumar-2109&theme=dracula&hide_border=true" alt="GitHub contribution streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dineshkumar-2109&theme=dracula&hide_border=true" alt="GitHub contribution activity graph" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=dineshkumar-2109&theme=dracula&no-frame=true&no-bg=true&margin-w=4" alt="GitHub profile trophies and achievements" />
-
-<img src="https://github-readme-stats.vercel.app/api/wakatime?username=dineshkumar-2109&theme=dracula&hide_border=true&layout=compact" alt="WakaTime coding activity statistics, if the matching WakaTime account is configured" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dineshkumar-2109&theme=dracula&hide_border=true" alt="GitHub activity graph" />
 
 </div>
 
-## 🐍 Contribution Snake
+## Connect
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dineshkumar-2109/dineshkumar-2109/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/dineshkumar-2109/dineshkumar-2109/output/github-contribution-grid-snake.svg" alt="Animated snake traversing my GitHub contribution graph" />
-  </picture>
-</div>
-
-## 📫 Connect With Me
-
-- **LinkedIn:** [Dinesh Kumar Komalagunta Nageswararao](https://www.linkedin.com/in/dinesh-kumar-komalagunta-nageswara-rao-632749371/)
+- **LinkedIn:** [Dinesh Kumar Komalagunta Nageswara Rao](https://www.linkedin.com/in/dinesh-kumar-komalagunta-nageswara-rao-632749371/)
 - **Portfolio:** [dineshportfolio-ashy.vercel.app](https://dineshportfolio-ashy.vercel.app/)
 - **Email:** [dineshkomalagunta@gmail.com](mailto:dineshkomalagunta@gmail.com)
 - **GitHub:** [dineshkumar-2109](https://github.com/dineshkumar-2109)
 
-**Open to:** SDE 1 and Full-Stack Developer opportunities in India and remote roles.
-
-<sub>GitHub analytics and badge images rely on public third-party services that may occasionally rate-limit or become unavailable. If needed, self-host supported widgets or deploy your own widget service.</sub>
+**Open to:** Software Developer, Backend, Full-Stack, and SDE 1 opportunities.
